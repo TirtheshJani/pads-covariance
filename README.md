@@ -184,7 +184,8 @@ The fold bundles of the planned study were regenerated with `python run_all.py -
 ## Stage 3: a network designed for the raw signals
 
 Fixed in `PREREGISTRATION_STAGE3.md` before any network of this stage saw the data; planned after
-the earlier results were known, on the same people. Deviations and checks are in `STAGE3_DEVIATIONS.md`. `Deep_raw`
+the earlier results were known on the same 390-person cohort (within every fold, training and test
+participants remain strictly disjoint). Deviations and checks are in `STAGE3_DEVIATIONS.md`. `Deep_raw`
 sees all 11 tasks, both wrists and six channels per wrist at 100 Hz; one of three encoders (residual, multi-scale,
 spectral) is chosen inside each training set, and every weight starts from a random initialisation. Test T4 compares
 it with LDA in AUC over the 50 folds (judged at 0.05/4 = 0.0125). Six exploratory arms (E1 to E6, no verdicts) change
