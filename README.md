@@ -217,7 +217,7 @@ Stage 3, arms: arms E1 to E5 trained 1,250 networks in 8.4 GPU hours (sum of the
 
 Every saved model of this submission is stored in the four `.tar` archives below on Google Drive (excluded from GitHub because of file size):
 
-- Google Drive folder: `<GOOGLE_DRIVE_LINK>`
+- Google Drive folder: `<[GOOGLE_DRIVE_LINK](https://drive.google.com/drive/folders/1wmLrxiq6WtrcVJ2TJwMf6EbvPecN1M2R?usp=sharing)>`
 
 Extract each archive in the repository root with `tar -xf <archive>`; the paths inside already start with `out/`. None holds a pretrained network.
 
