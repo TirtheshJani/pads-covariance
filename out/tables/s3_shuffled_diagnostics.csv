@@ -1,0 +1,6 @@
+split,fold,weights_identical_when_test_people_replaced,scaling_identical,weights_identical_to_saved_check_network,phi_permuted_vs_true_training_labels,test_auc
+0,0,True,True,True,0.038138332255979464,0.5675889328063242
+0,1,True,True,True,0.00711053652230123,0.6600790513833993
+0,2,True,True,True,-0.039431157078216,0.5320158102766799
+0,3,True,True,True,0.02262443438914029,0.6355731225296443
+0,4,True,True,True,-0.01739130434782602,0.6306818181818181

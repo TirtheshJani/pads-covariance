@@ -1,0 +1,33 @@
+quantity,value
+n_PD,276
+n_DD,114
+main.R,1.1411829521218677
+main.log_R,0.1320654016913571
+main.t,0.8356508016586304
+main.p_one_sided,0.1872812718728127
+main.ci95_R,"[0.8415976762771606, 1.5053352117538452]"
+logdet.logdet_diff_10dirs,-1.0159956003422863
+logdet.p_one_sided,0.46685331466853314
+logdet.variance_ratio_per_direction,"[1.2984108924865723, 1.0270593166351318, 0.8375800251960754, 0.8144064545631409, 1.1356805562973022, 0.7818990349769592, 0.9433021545410156, 1.1858340501785278, 0.9937898516654968, 0.9614841938018799]"
+followup.total_DD_over_PD,1.1352858543395996
+followup.within_over_PD,1.0551784038543701
+followup.between_over_PD,0.08010739833116531
+followup.between_share,0.07056143879890442
+followup.between_null_mean_share,0.026346605271100998
+followup.p_between,0.0004997501249375312
+check_sex_matched.DD_male_share,0.5
+check_sex_matched.PD_men_kept,81
+check_sex_matched.R_median,1.1130153868903627
+check_sex_matched.R_range,"[0.9533226394613381, 1.3485692255060335]"
+check_sex_matched.one_draw_test.R,1.262568501168761
+check_sex_matched.one_draw_test.log_R,0.23314813904694065
+check_sex_matched.one_draw_test.t,1.4511584043502808
+check_sex_matched.one_draw_test.p_one_sided,0.0761923807619238
+check_age_duration_adjusted.R,1.0875128154364155
+check_age_duration_adjusted.log_R,0.0838932682206153
+check_age_duration_adjusted.t,0.5139730850234442
+check_age_duration_adjusted.p_one_sided,0.2866713328667133
+duration_missing_or_implausible,19
+check_leave_one_out_R_range,"[1.086006345673896, 1.224281148862987]"
+holm.H1_followup,0.0009995002498750624
+holm.H1,0.1872812718728127

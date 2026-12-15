@@ -1,0 +1,78 @@
+number,source
+0.0125,"PREREGISTRATION_STAGE3.md, Section 6 (0.05/4)"
+0.42,"out/tables/s3_shuffled_null.csv (lowest mean AUC of the 19 other permutation seeds, 0.422)"
+0.605,out/tables/s3_shuffled.csv (mean test AUC of the failed shuffled-label check)
+0.64,"out/tables/v2_auc_per_condition.csv (atypical parkinsonism, highest of five models: 0.641)"
+0.76,"out/fold_metrics_pd_vs_dd.csv via Table 3 (LDA 0.758, authors' SVM 0.760, rounded)"
+39,"PREREGISTRATION_STAGE3.md, Section 3 (kernel 39 of candidate B); also out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)"
+83.9,Rizzo et al. 2016 abstract (reference rizzo2016): experts after follow-up
+90,out/tables/operating_points.csv (90% of PD correctly passed)
+128,"PREREGISTRATION_STAGE3.md, Section 3 (128-number vector per task)"
+768,"PREREGISTRATION_STAGE3.md, Section 4 (crop of 768 samples)"
+46,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+52,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+58,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+59,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+62,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+66,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+68,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+218,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+219,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+227,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+231,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+237,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+47.6,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+48.0,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+50.6,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+52.7,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+53.0,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+61.0,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+217.8,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+223.3,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+225.4,out/tables/confusion_pd_vs_dd.csv (mean and range over the 10 repeats)
+0.034,out/tables/s3_t4.csv (hi)
+0.142,out/tables/s3_t4.csv (lo)
+0.670,out/tables/s3_t4.csv (auc_new)
+0.041,out/tables/s3_t4.csv (p_inside_margin)
+0.588,"out/tables/s3_per_condition.csv (Deep_raw, multiple sclerosis)"
+0.755,"out/tables/s3_per_condition.csv (Deep_raw, essential tremor)"
+2.92,out/s3_progress.md (GPU hours after 50 of 50 folds)
+450,out/tables/s3_inner.csv (450 inner runs)
+11.9,out/tables/s3_summary.csv (ba_diff_lo -0.1189)
+12.4,out/tables/s3_summary.csv (Deep_raw row)
+13.1,out/tables/s3_summary.csv (Deep_raw row)
+46.1,out/tables/s3_summary.csv (Deep_raw row)
+49.3,out/tables/s3_summary.csv (Deep_raw row)
+61.4,out/tables/s3_summary.csv (Deep_raw row)
+62.0,out/tables/s3_summary.csv (Deep_raw row)
+74.6,out/tables/s3_summary.csv (Deep_raw row)
+54,out/tables/s3_confusion.csv (Deep_raw)
+56.1,out/tables/s3_confusion.csv (Deep_raw)
+63,out/tables/s3_confusion.csv (Deep_raw)
+70.1,out/tables/s3_confusion.csv (Deep_raw)
+85,out/tables/s3_confusion.csv (Deep_raw)
+191,out/tables/s3_confusion.csv (Deep_raw)
+205.9,out/tables/s3_confusion.csv (Deep_raw)
+225,out/tables/s3_confusion.csv (Deep_raw)
+289347,"STAGE3_DEVIATIONS.md (parameter counts of A, B, C with two outputs)"
+587523,"STAGE3_DEVIATIONS.md (parameter counts of A, B, C with two outputs)"
+55363,"STAGE3_DEVIATIONS.md (parameter counts of A, B, C with two outputs)"
+0.007,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.015,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.036,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.042,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.043,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.045,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.058,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.065,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.091,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.101,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.108,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.160,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.638,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.648,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.663,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+0.685,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+60.3,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+60.8,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)
+69.7,out/tables/s3_arms.csv (stage 3 arms: text and Table tab:arms)

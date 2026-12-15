@@ -1,0 +1,13 @@
+model,condition,auc_seen,auc_unseen,drop
+LDA,Essential Tremor,0.817,0.801,0.016
+LDA,Atypical Parkinsonism,0.624,0.581,0.043
+LDA,Multiple Sclerosis,0.756,0.721,0.035
+LDA,Other Movement Disorders,0.768,0.741,0.028
+PD_only,Essential Tremor,0.693,0.708,-0.015
+PD_only,Atypical Parkinsonism,0.515,0.497,0.018
+PD_only,Multiple Sclerosis,0.662,0.641,0.021
+PD_only,Other Movement Disorders,0.599,0.587,0.012
+SVM_authors,Essential Tremor,0.801,0.711,0.09
+SVM_authors,Atypical Parkinsonism,0.684,0.629,0.055
+SVM_authors,Multiple Sclerosis,0.763,0.711,0.051
+SVM_authors,Other Movement Disorders,0.767,0.698,0.069

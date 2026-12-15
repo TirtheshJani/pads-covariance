@@ -1,0 +1,88 @@
+quantity,value
+"network.arch_counts.(200, 20)",18
+"network.arch_counts.(50,)",14
+"network.arch_counts.(200,)",12
+"network.arch_counts.(500, 100, 20)",6
+network.median_epochs,17.5
+network.NN_minus_SVM_authors_BA.mean,-0.0035177865612648195
+network.NN_minus_SVM_authors_BA.ci95,"[-0.06810510435200295, 0.06106953122947331]"
+network.NN_minus_LDA_BA.mean,-0.013351072840203286
+network.NN_minus_LDA_BA.ci95,"[-0.07550509661195776, 0.04880295093155119]"
+network.NN_minus_LogReg_all_BA.mean,-0.021467955957086397
+network.NN_minus_LogReg_all_BA.ci95,"[-0.08258728630501681, 0.03965137439084401]"
+"network.inner_ba_by_arch.(50,)",0.6682269537480063
+"network.inner_ba_by_arch.(200,)",0.6567594896331738
+"network.inner_ba_by_arch.(200, 20)",0.6715942583732055
+"network.inner_ba_by_arch.(500, 100, 20)",0.654416427432217
+pd_only.k_ae_counts.20.0,41
+pd_only.k_ae_counts.10.0,6
+pd_only.k_ae_counts.5.0,2
+pd_only.k_ae_counts.2.0,1
+pd_only.k_pca_counts.20.0,48
+pd_only.k_pca_counts.10.0,2
+pd_only.AE_minus_Gaussian_AUC.mean,-0.008325945793337095
+pd_only.AE_minus_Gaussian_AUC.ci95,"[-0.04633242818615062, 0.029680536599476424]"
+pd_only.AE_minus_PCAresid_AUC.mean,-0.018923489553924328
+pd_only.AE_minus_PCAresid_AUC.ci95,"[-0.0467529147642909, 0.008905935656442248]"
+pd_only.AE_minus_LogReg_M_AUC.mean,-0.10856733483907396
+pd_only.AE_minus_LogReg_M_AUC.ci95,"[-0.18952708724530737, -0.02760758243284056]"
+pd_only.PCAresid_minus_LogReg_M_AUC.mean,-0.08964384528514965
+pd_only.PCAresid_minus_LogReg_M_AUC.ci95,"[-0.17295638043162392, -0.006331310138675397]"
+questionnaire.LDAwQ_minus_LDAw_BA.mean,0.04444325239977414
+questionnaire.LDAwQ_minus_LDAw_BA.ci95,"[-0.02351681989886003, 0.1124033246984083]"
+questionnaire.LDAwQ_minus_LDAw_AUC.mean,0.055306747600225845
+questionnaire.LDAwQ_minus_LDAw_AUC.ci95,"[0.003991507940504048, 0.10662198725994765]"
+questionnaire.LDAwQ_minus_LogRegQ_BA.mean,0.026651326933935612
+questionnaire.LDAwQ_minus_LogRegQ_BA.ci95,"[-0.02818839459941739, 0.08149104846728861]"
+questionnaire.LDAw_minus_LDA_BA.mean,0.004645398080180674
+questionnaire.LDAw_minus_LDA_BA.ci95,"[-0.01944447114887995, 0.028735267309241298]"
+rda_free.lambda_counts.0.0,3
+rda_free.lambda_counts.0.25,3
+rda_free.lambda_counts.0.5,5
+rda_free.lambda_counts.0.75,13
+rda_free.lambda_counts.1.0,26
+rda_free.M_counts.10.0,1
+rda_free.M_counts.15.0,11
+rda_free.M_counts.20.0,7
+rda_free.M_counts.30.0,6
+rda_free.M_counts.40.0,9
+rda_free.M_counts.50.0,16
+rda_free.folds_with_lambda_below_1,24
+rda_free.mean_inner_gain_over_best_LDA,0.006798830032348633
+rda_free.RDAfree_minus_LDA_BA.mean,-0.006589497459062683
+rda_free.RDAfree_minus_LDA_BA.ci95,"[-0.0398707721717175, 0.026691777253592133]"
+rda_free.RDAfree_minus_LDA_AUC.mean,-0.01240880858272162
+rda_free.RDAfree_minus_LDA_AUC.ci95,"[-0.0507273755215565, 0.025909758356113255]"
+h1_sex_matched_200_draws.R_median,1.1080944538116455
+h1_sex_matched_200_draws.p_median,0.2757242757242757
+h1_sex_matched_200_draws.p_range,"[0.029970029970029972, 0.5974025974025974]"
+h1_sex_matched_200_draws.share_p_below_0.05,0.045
+overlap.n_models,10
+overlap.n_people,390
+overlap.share_wrong_all,0.07692307692307693
+overlap.share_wrong_most,0.14358974358974358
+overlap.share_right_all,0.5205128205128206
+overlap.share_right_most,0.6846153846153846
+overlap.expected_wrong_all_if_independent,5.585927536527009e-07
+overlap.expected_right_all_if_independent,0.0663727158935878
+overlap.mean_pairwise_corr_error_rate,0.7254027296377452
+overlap.min_pairwise_corr,0.46041246356324744
+overlap.mean_kappa,0.5938728650102668
+overlap.kappa_range,"[0.41132075471698104, 0.841164056425636]"
+overlap.oracle_BA_any_model_right,0.8941647597254004
+overlap.majority_vote_BA,0.6990125635234331
+overlap.majority_vote_BA_sd,0.059586060101434
+overlap.best_single_model,LogReg_all
+overlap.best_single_BA,0.6941041784302654
+overlap.hard_PD_vs_easy_PD.age.median_hard,64.0
+overlap.hard_PD_vs_easy_PD.age.median_easy,67.0
+overlap.hard_PD_vs_easy_PD.age.n_hard,21
+overlap.hard_PD_vs_easy_PD.age.n_easy,210
+overlap.hard_PD_vs_easy_PD.age.p_mannwhitney,0.23777847536463526
+overlap.hard_PD_vs_easy_PD.duration.median_hard,8.0
+overlap.hard_PD_vs_easy_PD.duration.median_easy,6.0
+overlap.hard_PD_vs_easy_PD.duration.n_hard,21
+overlap.hard_PD_vs_easy_PD.duration.n_easy,203
+overlap.hard_PD_vs_easy_PD.duration.p_mannwhitney,0.059539645364682085
+overlap.hard_PD_vs_easy_PD.male_share.hard,0.6666666666666666
+overlap.hard_PD_vs_easy_PD.male_share.easy,0.7476190476190476

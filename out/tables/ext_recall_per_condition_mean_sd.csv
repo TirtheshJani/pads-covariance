@@ -1,0 +1,73 @@
+model,condition,mean,std
+LDA,Atypical Parkinsonism,37.3,7.2
+LDA,Essential Tremor,71.4,4.5
+LDA,Multiple Sclerosis,50.9,7.7
+LDA,Other Movement Disorders,58.7,3.6
+LDA_w,Atypical Parkinsonism,38.7,7.6
+LDA_w,Essential Tremor,69.6,3.9
+LDA_w,Multiple Sclerosis,60.9,7.5
+LDA_w,Other Movement Disorders,59.7,3.1
+LDA_w_plus_Q,Atypical Parkinsonism,38.0,4.5
+LDA_w_plus_Q,Essential Tremor,87.9,3.8
+LDA_w_plus_Q,Multiple Sclerosis,70.9,10.3
+LDA_w_plus_Q,Other Movement Disorders,66.2,4.3
+LogReg_M,Atypical Parkinsonism,45.3,8.8
+LogReg_M,Essential Tremor,68.9,4.8
+LogReg_M,Multiple Sclerosis,56.4,11.2
+LogReg_M,Other Movement Disorders,62.2,4.9
+LogReg_Q,Atypical Parkinsonism,34.7,4.2
+LogReg_Q,Essential Tremor,86.8,2.9
+LogReg_Q,Multiple Sclerosis,70.9,8.4
+LogReg_Q,Other Movement Disorders,72.5,1.6
+LogReg_age_sex,Atypical Parkinsonism,46.7,0.0
+LogReg_age_sex,Essential Tremor,36.1,2.0
+LogReg_age_sex,Multiple Sclerosis,44.5,5.2
+LogReg_age_sex,Other Movement Disorders,58.5,0.9
+LogReg_all,Atypical Parkinsonism,39.3,3.8
+LogReg_all,Essential Tremor,66.1,4.2
+LogReg_all,Multiple Sclerosis,50.9,6.4
+LogReg_all,Other Movement Disorders,60.0,2.1
+MLP_M,Atypical Parkinsonism,41.3,5.3
+MLP_M,Essential Tremor,62.1,5.4
+MLP_M,Multiple Sclerosis,47.3,9.4
+MLP_M,Other Movement Disorders,56.7,6.1
+Majority,Atypical Parkinsonism,0.0,0.0
+Majority,Essential Tremor,0.0,0.0
+Majority,Multiple Sclerosis,0.0,0.0
+Majority,Other Movement Disorders,0.0,0.0
+NN_all,Atypical Parkinsonism,44.0,7.8
+NN_all,Essential Tremor,70.4,7.9
+NN_all,Multiple Sclerosis,47.3,7.2
+NN_all,Other Movement Disorders,58.2,6.3
+PD_only,Atypical Parkinsonism,69.3,14.8
+PD_only,Essential Tremor,78.2,3.6
+PD_only,Multiple Sclerosis,84.5,8.6
+PD_only,Other Movement Disorders,70.5,5.8
+QDA,Atypical Parkinsonism,60.7,10.6
+QDA,Essential Tremor,66.1,6.6
+QDA,Multiple Sclerosis,58.2,15.0
+QDA,Other Movement Disorders,62.3,9.8
+RDA,Atypical Parkinsonism,37.3,7.2
+RDA,Essential Tremor,71.4,4.5
+RDA,Multiple Sclerosis,50.9,7.7
+RDA,Other Movement Disorders,58.7,3.6
+RDA_all_directions,Atypical Parkinsonism,38.7,2.8
+RDA_all_directions,Essential Tremor,66.4,6.1
+RDA_all_directions,Multiple Sclerosis,40.9,8.8
+RDA_all_directions,Other Movement Disorders,53.8,3.6
+RDA_free,Atypical Parkinsonism,44.7,9.5
+RDA_free,Essential Tremor,67.1,5.0
+RDA_free,Multiple Sclerosis,53.6,11.7
+RDA_free,Other Movement Disorders,60.5,4.4
+RF_M,Atypical Parkinsonism,30.0,9.6
+RF_M,Essential Tremor,51.4,6.1
+RF_M,Multiple Sclerosis,46.4,8.0
+RF_M,Other Movement Disorders,40.8,4.6
+SVM_M,Atypical Parkinsonism,44.0,7.2
+SVM_M,Essential Tremor,68.2,5.9
+SVM_M,Multiple Sclerosis,47.3,15.3
+SVM_M,Other Movement Disorders,57.5,5.7
+SVM_authors,Atypical Parkinsonism,41.3,6.1
+SVM_authors,Essential Tremor,63.9,4.6
+SVM_authors,Multiple Sclerosis,45.5,13.6
+SVM_authors,Other Movement Disorders,53.2,5.5

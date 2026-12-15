@@ -1,0 +1,11 @@
+- 2026-12-12 17:52 Eastern Standard Time: 1 of 50 folds trained; encoder chosen so far {'A': 1}; mean inner AUC by candidate {'A': 0.635, 'B': 0.579, 'C': 0.596}; GPU hours so far 0.03
+- 2026-12-12 18:29 Eastern Standard Time: 5 of 50 folds trained; encoder chosen so far {'A': 2, 'C': 2, 'B': 1}; mean inner AUC by candidate {'A': 0.58, 'B': 0.591, 'C': 0.6}; GPU hours so far 0.20
+- 2026-12-12 18:48 Eastern Standard Time: 10 of 50 folds trained; encoder chosen so far {'B': 4, 'A': 3, 'C': 3}; mean inner AUC by candidate {'A': 0.591, 'B': 0.599, 'C': 0.591}; GPU hours so far 0.52
+- 2026-12-12 19:10 Eastern Standard Time: 15 of 50 folds trained; encoder chosen so far {'B': 7, 'C': 5, 'A': 3}; mean inner AUC by candidate {'A': 0.585, 'B': 0.607, 'C': 0.596}; GPU hours so far 0.89
+- 2026-12-12 19:29 Eastern Standard Time: 20 of 50 folds trained; encoder chosen so far {'B': 11, 'C': 6, 'A': 3}; mean inner AUC by candidate {'A': 0.584, 'B': 0.608, 'C': 0.593}; GPU hours so far 1.21
+- 2026-12-12 19:46 Eastern Standard Time: 25 of 50 folds trained; encoder chosen so far {'B': 14, 'C': 7, 'A': 4}; mean inner AUC by candidate {'A': 0.581, 'B': 0.612, 'C': 0.595}; GPU hours so far 1.49
+- 2026-12-12 20:00 Eastern Standard Time: 30 of 50 folds trained; encoder chosen so far {'B': 16, 'C': 10, 'A': 4}; mean inner AUC by candidate {'A': 0.579, 'B': 0.613, 'C': 0.599}; GPU hours so far 1.72
+- 2026-12-12 20:19 Eastern Standard Time: 35 of 50 folds trained; encoder chosen so far {'B': 19, 'C': 12, 'A': 4}; mean inner AUC by candidate {'A': 0.578, 'B': 0.613, 'C': 0.6}; GPU hours so far 2.03
+- 2026-12-12 20:35 Eastern Standard Time: 40 of 50 folds trained; encoder chosen so far {'B': 22, 'C': 14, 'A': 4}; mean inner AUC by candidate {'A': 0.581, 'B': 0.616, 'C': 0.6}; GPU hours so far 2.31
+- 2026-12-12 20:58 Eastern Standard Time: 45 of 50 folds trained; encoder chosen so far {'B': 26, 'C': 14, 'A': 5}; mean inner AUC by candidate {'A': 0.585, 'B': 0.615, 'C': 0.599}; GPU hours so far 2.68
+- 2026-12-12 21:13 Eastern Standard Time: 50 of 50 folds trained; encoder chosen so far {'B': 28, 'C': 15, 'A': 7}; mean inner AUC by candidate {'A': 0.587, 'B': 0.615, 'C': 0.6}; GPU hours so far 2.92

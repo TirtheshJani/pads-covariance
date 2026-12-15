@@ -1,0 +1,10 @@
+data/
+out/models*/
+out/*.npy
+out/folds/*.npy
+__pycache__/
+.pytest_cache/
+.venv/
+out/models_extra/
+# participant details and free-text diagnosis comments (PADS data, CC BY-NC-SA 4.0): rebuilt by src/features.py
+out/meta.csv

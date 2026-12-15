@@ -1,0 +1,14 @@
+,balanced_accuracy,auc,sensitivity_PD,specificity_DD,precision_DD,f1_DD
+Always predict PD,50.0,50.0,100.0,0.0,0.0,0.0
+"Logistic regression, age + sex",66.9,68.2,70.7,63.1,38.3,47.5
+"Authors' SVM, all features",80.6,89.9,90.2,71.1,68.6,69.5
+"Logistic regression, all features",79.1,91.2,89.8,68.4,66.9,67.3
+"RDA, all directions",77.0,87.8,81.6,72.4,55.4,61.0
+"Logistic regression, M dirs",80.4,89.6,85.9,74.9,60.4,66.4
+"SVM, M dirs",83.6,89.7,85.9,81.2,62.5,70.3
+"Random forest, M dirs",73.8,86.7,92.8,54.8,70.7,59.7
+"Neural network, M dirs",75.4,86.8,88.8,62.1,62.9,62.0
+LDA (shared spread),77.7,87.7,81.9,73.5,54.0,62.0
+QDA (own spread),72.8,83.1,63.1,82.5,40.0,53.3
+RDA (spread chosen by CV),77.7,87.7,81.9,73.5,54.0,62.0
+Model of PD alone,57.0,60.1,60.9,53.2,26.8,35.2

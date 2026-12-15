@@ -1,0 +1,205 @@
+{
+ "sex": {
+  "LogReg_age_sex": {
+   "BA_all": 58.8,
+   "BA_men": 49.1,
+   "BA_women": 49.0,
+   "BA_mean_of_sexes": 49.1,
+   "BA_sex_matched": 49.1
+  },
+  "SVM_authors": {
+   "BA_all": 67.6,
+   "BA_men": 64.2,
+   "BA_women": 70.0,
+   "BA_mean_of_sexes": 67.1,
+   "BA_sex_matched": 67.1
+  },
+  "NN_all": {
+   "BA_all": 67.3,
+   "BA_men": 64.7,
+   "BA_women": 68.5,
+   "BA_mean_of_sexes": 66.6,
+   "BA_sex_matched": 66.6
+  },
+  "LogReg_all": {
+   "BA_all": 69.4,
+   "BA_men": 67.4,
+   "BA_women": 68.9,
+   "BA_mean_of_sexes": 68.1,
+   "BA_sex_matched": 68.1
+  },
+  "LDA": {
+   "BA_all": 68.6,
+   "BA_men": 66.9,
+   "BA_women": 67.2,
+   "BA_mean_of_sexes": 67.1,
+   "BA_sex_matched": 67.0
+  },
+  "QDA": {
+   "BA_all": 65.8,
+   "BA_men": 62.1,
+   "BA_women": 68.2,
+   "BA_mean_of_sexes": 65.1,
+   "BA_sex_matched": 65.2
+  },
+  "RDA_free": {
+   "BA_all": 67.9,
+   "BA_men": 64.8,
+   "BA_women": 68.6,
+   "BA_mean_of_sexes": 66.7,
+   "BA_sex_matched": 66.7
+  },
+  "PD_only": {
+   "BA_all": 58.5,
+   "BA_men": 56.9,
+   "BA_women": 58.6,
+   "BA_mean_of_sexes": 57.7,
+   "BA_sex_matched": 57.7
+  },
+  "LDA_w_plus_Q": {
+   "BA_all": 73.5,
+   "BA_men": 73.5,
+   "BA_women": 71.2,
+   "BA_mean_of_sexes": 72.4,
+   "BA_sex_matched": 72.3
+  }
+ },
+ "sex_counts": {
+  "PD_men": 195,
+  "PD_women": 81,
+  "DD_men": 57,
+  "DD_women": 57,
+  "PD_men_kept": 81
+ },
+ "learning_curve": [
+  {
+   "fraction": 0.25,
+   "metric": "balanced_accuracy",
+   "LDA": 0.6285,
+   "SVM_authors": 0.5824,
+   "diff": 0.0461,
+   "lo": -0.0609,
+   "hi": 0.1531
+  },
+  {
+   "fraction": 0.25,
+   "metric": "auc",
+   "LDA": 0.6891,
+   "SVM_authors": 0.6657,
+   "diff": 0.0233,
+   "lo": -0.1068,
+   "hi": 0.1535
+  },
+  {
+   "fraction": 0.5,
+   "metric": "balanced_accuracy",
+   "LDA": 0.6686,
+   "SVM_authors": 0.6347,
+   "diff": 0.0338,
+   "lo": -0.0539,
+   "hi": 0.1216
+  },
+  {
+   "fraction": 0.5,
+   "metric": "auc",
+   "LDA": 0.7202,
+   "SVM_authors": 0.7181,
+   "diff": 0.0021,
+   "lo": -0.0772,
+   "hi": 0.0814
+  },
+  {
+   "fraction": 0.75,
+   "metric": "balanced_accuracy",
+   "LDA": 0.681,
+   "SVM_authors": 0.6742,
+   "diff": 0.0068,
+   "lo": -0.0561,
+   "hi": 0.0697
+  },
+  {
+   "fraction": 0.75,
+   "metric": "auc",
+   "LDA": 0.7495,
+   "SVM_authors": 0.7469,
+   "diff": 0.0026,
+   "lo": -0.0539,
+   "hi": 0.059
+  },
+  {
+   "fraction": 1.0,
+   "metric": "balanced_accuracy",
+   "LDA": 0.686,
+   "SVM_authors": 0.6762,
+   "diff": 0.0098,
+   "lo": -0.0544,
+   "hi": 0.0741
+  },
+  {
+   "fraction": 1.0,
+   "metric": "auc",
+   "LDA": 0.758,
+   "SVM_authors": 0.7601,
+   "diff": -0.0021,
+   "lo": -0.0554,
+   "hi": 0.0511
+  }
+ ],
+ "boxM": {
+  "M_most_often_chosen": 50,
+  "folds_choosing_it": 27,
+  "by_M": {
+   "10": {
+    "box_M": 204.9,
+    "p": 0.7236381809095452,
+    "perms": 2000
+   },
+   "20": {
+    "box_M": 844.1,
+    "p": 0.8605697151424287,
+    "perms": 2000
+   },
+   "30": {
+    "box_M": 2396.4,
+    "p": 0.3343328335832084,
+    "perms": 2000
+   },
+   "40": {
+    "box_M": 3984.0,
+    "p": 0.17791104447776113,
+    "perms": 2000
+   },
+   "50": {
+    "box_M": 6029.8,
+    "p": 0.021897810218978103,
+    "perms": 10000
+   }
+  }
+ },
+ "H2_rule_based": {
+  "mean": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "t": NaN,
+  "p": 1.0
+ },
+ "H2_free": {
+  "mean": -0.006589497459062683,
+  "lo": -0.0398707721717175,
+  "hi": 0.026691777253592133,
+  "t": -0.39788412653026356,
+  "p": 0.6537780843416023
+ },
+ "H3_noninferiority_0.05": {
+  "mean": -0.10024138904573687,
+  "lo": -0.1800017436819647,
+  "hi": -0.02048103440950906,
+  "t": -1.2658400500570295,
+  "p": 0.8942220199897076
+ },
+ "holm_H1_H2_H3": [
+  0.06569343065693431,
+  1.0,
+  1.0
+ ]
+}

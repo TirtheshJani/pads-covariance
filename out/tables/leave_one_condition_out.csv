@@ -1,0 +1,17 @@
+held_out,model,recall_unseen,auc,pd_recall
+Atypical Parkinsonism,LDA,25.3,0.581,81.8
+Atypical Parkinsonism,PD_only,47.3,0.497,53.5
+Atypical Parkinsonism,RDA,25.3,0.581,81.8
+Atypical Parkinsonism,SVM_authors,23.3,0.629,83.5
+Essential Tremor,LDA,69.3,0.801,76.9
+Essential Tremor,PD_only,80.7,0.708,41.3
+Essential Tremor,RDA,68.2,0.794,76.7
+Essential Tremor,SVM_authors,35.0,0.711,83.5
+Multiple Sclerosis,LDA,45.5,0.721,79.1
+Multiple Sclerosis,PD_only,66.4,0.641,47.8
+Multiple Sclerosis,RDA,45.5,0.721,79.1
+Multiple Sclerosis,SVM_authors,32.7,0.711,84.0
+Other Movement Disorders,LDA,42.3,0.741,86.1
+Other Movement Disorders,PD_only,68.0,0.587,47.3
+Other Movement Disorders,RDA,42.2,0.742,86.2
+Other Movement Disorders,SVM_authors,14.3,0.698,95.3

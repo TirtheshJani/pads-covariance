@@ -1,0 +1,5 @@
+model,Atypical Parkinsonism,Essential Tremor,Multiple Sclerosis,Other Movement Disorders
+LDA_w,38.7,69.6,60.9,59.7
+LDA_w_plus_Q,38.0,87.9,70.9,66.2
+LogReg_Q,34.7,86.8,70.9,72.5
+NN_all,44.0,70.4,47.3,58.2

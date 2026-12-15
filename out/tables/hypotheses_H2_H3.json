@@ -1,0 +1,63 @@
+{
+  "H2_RDA_minus_LDA_BA": {
+    "mean": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "verdict": "against H2 (no meaningful difference)",
+    "folds_where_RDA_differs_from_LDA": 0,
+    "n_folds": 50,
+    "raw_best_lambda_counts": {
+      "1.0": 48,
+      "0.75": 1,
+      "0.0": 1
+    },
+    "chosen_M_counts": {
+      "50": 27,
+      "40": 15,
+      "20": 4,
+      "15": 2,
+      "10": 1,
+      "30": 1
+    }
+  },
+  "H3_PDonly_minus_LogReg_AUC": {
+    "mean": -0.10024138904573687,
+    "ci95": [
+      -0.1800017436819647,
+      -0.02048103440950906
+    ],
+    "verdict": "inconclusive",
+    "chosen_M_pd_counts": {
+      "10": 14,
+      "15": 13,
+      "30": 8,
+      "40": 6,
+      "50": 4,
+      "8": 3,
+      "20": 2
+    }
+  },
+  "sensitivity_QDA_minus_LDA_BA": {
+    "mean": -0.028023574251835135,
+    "ci95": [
+      -0.12039317822697024,
+      0.06434602972329997
+    ]
+  },
+  "RDA_minus_SVM_authors_BA": {
+    "mean": 0.009833286278938466,
+    "ci95": [
+      -0.054437013827653424,
+      0.07410358638553036
+    ]
+  },
+  "RDA_minus_LogReg_all_BA": {
+    "mean": -0.008116883116883107,
+    "ci95": [
+      -0.05797299508097375,
+      0.041739228847207537
+    ]
+  }
+}

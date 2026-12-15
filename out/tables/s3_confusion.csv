@@ -1,0 +1,3 @@
+model,true_class,repeats,pred_PD_mean,pred_PD_min,pred_PD_max,pred_DD_mean,pred_DD_min,pred_DD_max,pooled_recall
+Deep_raw,PD,10,205.9,191,225,70.1,51,85,0.7460144927536232
+Deep_raw,DD,10,57.9,51,60,56.1,54,63,0.4921052631578947

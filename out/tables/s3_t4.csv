@@ -1,0 +1,2 @@
+test,new,base,metric,auc_new,auc_base,mean,lo,hi,p,p_inside_margin,se,alpha,margin,verdict,sentence
+T4,Deep_raw,LDA,auc,0.6701374929418408,0.7579618859401468,-0.08782439299830605,-0.14183859249798436,-0.033810193498627725,0.0019862162591982547,0.04068897328478971,0.02687841614571238,0.0125,0.04,against,"A network trained from scratch on the full raw signals, with its form chosen inside each training set, did not improve on LDA; a gain of 0.04 AUC is excluded (-0.088, 95% interval -0.142 to -0.034)."

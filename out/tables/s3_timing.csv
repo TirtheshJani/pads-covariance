@@ -1,0 +1,2 @@
+inner_folds,candidates,fold_choice,inner_seconds,inner_seconds_per_network_A,inner_seconds_per_network_B,inner_seconds_per_network_C,final_seconds,fold_seconds,projected_T4_gpu_hours,projected_T4_gpu_hours_if_slowest_candidate_chosen
+3,ABC,A,74.64999999999999,4.11,18.666666666666668,2.106666666666667,30.02,104.66999999999999,1.4537499999999997,2.660919074069131
