@@ -108,7 +108,7 @@ assignments are saved to `out/folds/` so any run can be stopped and restarted.
 - The authors' SVM (RBF, C in {0.1, 1, 10, 100}, standardised features, class-by-sex weights) is rebuilt from their public code; on their folds it gives 66.3% balanced accuracy against their stored 66.25%.
 - The authors' feed-forward network on all features is rebuilt in `src/gpu_nets.py` (LeakyReLU, AdamW, learning rate 0.001, batches of 16, early stopping with patience 10 on a 10% validation split, their layer grid chosen by inner 5-fold CV). It keeps the weights with the best validation loss. On the authors' folds it gives 67.9% against their stored 70.77%; their random seeds are not available.
 - The extension experiments were added after the planned results were known and are exploratory.
-- Data licence: CC BY-NC-SA 4.0. The data are not redistributed here.
+- Data licence: PADS is licensed under CC BY-NC-SA 4.0 (Varghese et al., 2024, PhysioNet `doi:10.13026/m0w9-zx22`). Raw recordings and `out/meta.csv` are not redistributed here; see **Licence and attribution** below.
 
 Package versions used: numpy 2.4.6, scipy 1.17.1, pandas 2.3.3, scikit-learn 1.9.1, matplotlib 3.11.2, joblib 1.6.0, torch 2.6.0 (CUDA 12.4).
 
@@ -230,4 +230,10 @@ Extract each archive in the repository root with `tar -xf <archive>`; the paths 
 | `pads_models_stage3.tar` | 2.35 GB | `9faf0269887f3eda2adc0781ad4fbb70691e5d5ab141e3932bfd0353dec2b42a` | `models/s3/`: the stage 3 networks (T4 and arms E1 to E5) and the encoder chosen in each fold |
 
 An earlier archive also holds the pretrained network of T3; it is not part of this submission.
+
+## Licence and attribution
+
+- **Upstream dataset:** The Parkinson's Disease Smartwatch (PADS) dataset (version 1.0.0) by J. Varghese, A. Brenner, L. Plagwitz, C. van Alen, M. Fujarski, and T. Warnecke (PhysioNet, 2024, `doi:10.13026/m0w9-zx22`; *npj Parkinson's Disease* 10:9, 2024, `doi:10.1038/s41531-023-00625-7`) is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Raw recordings and `out/meta.csv` (including free-text diagnosis comments) are not included in this repository.
+- **Derived outputs:** Files in this repository containing de-identified PADS subject IDs, condition labels, fold assignments, or participant metadata tables (`out/predictions_*.csv`, `out/folds.csv`, `out/folds/*.csv`, `docs/REPEAT_CHECK.md`, and `docs/LABEL_COMMENTS.md`) are derived from PADS and are shared under **CC BY-NC-SA 4.0** (non-commercial, share-alike).
+- **Code:** Original code in `src/`, `tests/`, `tools/`, and `run_all.py` is released under the MIT Licence (except where adapted from the dataset authors' public `pads-project` repository, cited in the report).
 
