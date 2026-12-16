@@ -110,10 +110,8 @@ assignments are saved to `out/folds/` so any run can be stopped and restarted.
 - The extension experiments were added after the planned results were known and are exploratory.
 - Data licence: PADS is licensed under CC BY-NC-SA 4.0 (Varghese et al., 2024, PhysioNet `doi:10.13026/m0w9-zx22`). Raw recordings and `out/meta.csv` are not redistributed here; see **Licence and attribution** below.
 
-Package versions used: numpy 2.4.6, scipy 1.17.1, pandas 2.3.3, scikit-learn 1.9.1, matplotlib 3.11.2, joblib 1.6.0, torch 2.6.0 (CUDA 12.4).
 
-
-## Checks added after review
+## Extra checks
 
     python src/review_checks.py
 
@@ -122,7 +120,7 @@ it needs the first two commands of (b) in the quick start (the download and `src
 
 ## Result files in `out/`
 
-`h1_results.json`, `h1_per_condition.csv` (H1), `tables/hypotheses_H2_H3.json` and `tables/ext_results.json` (paired differences with intervals), `folds.csv` (outer fold of every person in every split), `fold_metrics_*.csv`, `choices_*.csv` (settings chosen in each fold), `figures/`. `requirements.txt` lists the packages; PyTorch 2.6.0 (CUDA 12.4 build) is needed for `src/gpu_nets.py` and `src/extensions.py`.
+`h1_results.json`, `h1_per_condition.csv` (H1), `tables/hypotheses_H2_H3.json` and `tables/ext_results.json` (paired differences with intervals), `folds.csv` (outer fold of every person in every split), `fold_metrics_*.csv`, `choices_*.csv` (settings chosen in each fold), `figures/`.
 
 ## Packages
 
@@ -165,10 +163,8 @@ The `score` column of the prediction files (label 1 is DD, so a higher score mea
 
 New files in `src/`: `v2io.py` (reads the fold bundles, appends predictions), `analysis_v2.py` (paired test, Holm,
 verdict rule, margin probability, person bootstrap, tables and figure), `variance_retained.py`, `trust.py`, `repeatability.py`, `tremor_features.py`, `blocks.py`,
-`scratch_encoder.py` (input and random-weight harnet10 layout of the networks from random weights), `finetune.py`, `rocket.py`. Each has a test file in `tests/`. Of the files of the planned study, the source files
-changed only by added `Math:` docstring lines that point to `docs/MATH_NOTES.md`; `run_all.py` gained the later
-steps; this README, `requirements.txt` and `.gitignore` were updated; and `out/meta.csv` (participant details and
-free-text diagnosis comments) is no longer included, because `src/features.py` rebuilds it from the PADS files.
+`scratch_encoder.py` (input and random-weight harnet10 layout of the networks from random weights), `finetune.py`, `rocket.py`. Each has a test file in `tests/`. `out/meta.csv` (participant details and free-text diagnosis comments) is not
+included; `src/features.py` rebuilds it from the PADS files.
 
 GPU: `finetune.py`, `finetune_gyro.py` and `deep_raw.py` run every network on a CUDA GPU and stop if there is none;
 they never fall back to the CPU. They switch TF32 off and make cuDNN deterministic, so a network's output does not depend on the batch it is
@@ -233,7 +229,7 @@ An earlier archive also holds the pretrained network of T3; it is not part of th
 
 ## Licence and attribution
 
-- **Upstream dataset:** The Parkinson's Disease Smartwatch (PADS) dataset (version 1.0.0) by J. Varghese, A. Brenner, L. Plagwitz, C. van Alen, M. Fujarski, and T. Warnecke (PhysioNet, 2024, `doi:10.13026/m0w9-zx22`; *npj Parkinson's Disease* 10:9, 2024, `doi:10.1038/s41531-023-00625-7`) is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Raw recordings and `out/meta.csv` (including free-text diagnosis comments) are not included in this repository.
-- **Derived outputs:** Files in this repository containing de-identified PADS subject IDs, condition labels, fold assignments, or participant metadata tables (`out/predictions_*.csv`, `out/folds.csv`, `out/folds/*.csv`, `docs/REPEAT_CHECK.md`, and `docs/LABEL_COMMENTS.md`) are derived from PADS and are shared under **CC BY-NC-SA 4.0** (non-commercial, share-alike).
-- **Code:** Original code in `src/`, `tests/`, `tools/`, and `run_all.py` is released under the MIT Licence (except where adapted from the dataset authors' public `pads-project` repository, cited in the report).
+- Upstream dataset: the Parkinson's Disease Smartwatch (PADS) dataset (version 1.0.0) by J. Varghese, A. Brenner, L. Plagwitz, C. van Alen, M. Fujarski, and T. Warnecke (PhysioNet, 2024, `doi:10.13026/m0w9-zx22`; *npj Parkinson's Disease* 10:9, 2024, `doi:10.1038/s41531-023-00625-7`) is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Raw recordings and `out/meta.csv` (including free-text diagnosis comments) are not included in this repository.
+- Derived outputs: files in this repository containing de-identified PADS subject IDs, condition labels, fold assignments, or participant metadata tables (`out/predictions_*.csv`, `out/folds.csv`, `out/folds/*.csv`, `docs/REPEAT_CHECK.md`, and `docs/LABEL_COMMENTS.md`) are derived from PADS and are shared under CC BY-NC-SA 4.0 (non-commercial, share-alike).
+- Code: original code in `src/`, `tests/`, `tools/`, and `run_all.py` is released under the MIT Licence (except where adapted from the dataset authors' public `pads-project` repository, cited in the report).
 
