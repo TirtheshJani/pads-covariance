@@ -157,16 +157,16 @@ def architecture_figure(path=F / "fig_s3_architecture.pdf"):
     ys = [31, 22.5, 7]
     labels = ["task 1: Relaxed1", "task 2: Relaxed2", "task 11: Entrainment2"]
     for y, lab in zip(ys, labels):
-        box(1, y, 17, 5.5, f"{lab}\n12 channels x 976 samples", fc="#f5f5f5", ec="0.45", fs=7)
-    ax.text(9.5, 17.2, "...", ha="center", va="center", fontsize=10)
-    box(25, 6, 20, 31, "shared encoder\n(one of A, B, C,\nchosen inside each\ntraining set)\n\nA: residual network\nB: multi-scale network\nC: log Welch spectrum\n+ convolutions\n\n-> 128 numbers per task")
+        box(0.5, y, 18.5, 5.5, f"{lab}\n12 channels \u00d7 976 samples", fc="#f5f5f5", ec="0.45", fs=7)
+    ax.text(9.75, 17.2, "...", ha="center", va="center", fontsize=10)
+    box(25, 6, 20, 31, "shared encoder\n(one of A, B, C,\nchosen inside each\ntraining set)\n\nA: residual network\nB: multi-scale network\nC: log Welch spectrum\n+ convolutions\n\n$\\rightarrow$ 128 numbers per task")
     for y in ys:
-        arrow(18.5, y + 2.75, 25, y + 2.75)
+        arrow(19.6, y + 2.75, 25, y + 2.75)
     box(51, 17, 13, 9, "+ learned task\nembedding\n(128 per task)")
     arrow(45.5, 21.5, 51, 21.5)
     box(69, 17, 13, 9, "attention:\none weight per\ntask (softmax\nover 11 tasks)")
     arrow(64.5, 21.5, 69, 21.5)
-    box(86.5, 17, 12.5, 9, "weighted mean\ndropout 0.3\nlinear layer\n-> P(PD), P(DD)")
+    box(86.5, 17, 12.5, 9, "weighted mean\ndropout 0.3\nlinear layer\n$\\rightarrow$ P(PD), P(DD)")
     arrow(82.5, 21.5, 86.5, 21.5)
     ax.text(51, 9.5, "Training only: crop of 768 samples, rotation of each wrist up to 15 degrees,\n"
                      "amplitude factor 0.9 to 1.1, each task dropped from the mean with probability 0.1.\n"
